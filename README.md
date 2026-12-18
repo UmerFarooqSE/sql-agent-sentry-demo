@@ -129,6 +129,16 @@ var chatOptions = new ChatOptions
 4. A [Sentry account](https://sentry.io/signup/) (the free plan is enough) and a .NET project in it.
 5. An API key for an OpenAI-compatible chat endpoint. The results above use [Groq](https://console.groq.com/keys) with `openai/gpt-oss-120b`.
 
+### Tested With
+
+1. .NET 10
+2. Sentry 7.1.0 and Sentry.Extensions.AI 7.1.0
+3. Microsoft.Extensions.AI 11.1.0 and Microsoft.Extensions.AI.OpenAI 11.1.0
+4. Microsoft.Data.SqlClient 8.0.0
+5. Microsoft.Extensions.Configuration.UserSecrets 11.0.1
+6. Microsoft.Bcl.Cryptography 11.0.1, referenced directly to replace a vulnerable version that came in indirectly
+7. Model: `openai/gpt-oss-120b` on Groq's free tier, measured on December 17, 2026 (UTC)
+
 ### Setup
 
 1. Clone the repository:
