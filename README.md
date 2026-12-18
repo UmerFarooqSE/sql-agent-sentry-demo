@@ -123,10 +123,11 @@ var chatOptions = new ChatOptions
 
 ### Requirements
 
-1. .NET 10 SDK
-2. SQL Server (any edition, including Express)
-3. A Sentry account (the free plan is enough) and a .NET project in it
-4. An API key for an OpenAI-compatible chat endpoint. The results above use Groq with `openai/gpt-oss-120b`.
+1. [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+2. [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads), any edition. The free Express or Developer edition is enough.
+3. [SQL Server Management Studio](https://learn.microsoft.com/ssms/download-sql-server-management-studio-ssms), or any tool that can run the SQL scripts.
+4. A [Sentry account](https://sentry.io/signup/) (the free plan is enough) and a .NET project in it.
+5. An API key for an OpenAI-compatible chat endpoint. The results above use [Groq](https://console.groq.com/keys) with `openai/gpt-oss-120b`.
 
 ### Setup
 
