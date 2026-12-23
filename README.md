@@ -93,6 +93,12 @@ The AI Agents dashboard, filtered to the measured runs: 60 model calls, 30 tool 
 
 ![Sentry AI Agents dashboard for the 30 measured runs](docs/images/ai-agents-overview.png)
 
+### The silent retry during setup
+
+During my first setup check, with a different provider, the terminal showed nothing for almost 7 minutes. Sentry's issue showed why: "Retry failed after 4 tries." Each try hit the client's default timeout of 100 seconds. Program.cs now sets a 60-second timeout and 1 retry, prints the real error, and finishes every transaction in a `finally` block, so even failed runs reach Sentry.
+
+![Sentry issue: Retry failed after 4 tries, each stopped by a 100-second timeout](docs/images/sentry-silent-retry.png)
+
 ## How the Agent Is Traced
 
 The whole integration is three calls:

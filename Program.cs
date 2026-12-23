@@ -61,6 +61,7 @@ int toolCalls = 0;
 AIFunction[] tools = version == "before"
     ? new[]
     {
+        // Before: one tool that returns every matching row
         AIFunctionFactory.Create(
             SearchCustomersAllRowsAsync,
             "search_customers",
@@ -68,6 +69,7 @@ AIFunction[] tools = version == "before"
     }
     : new[]
     {
+        // After: the database counts, and lists are capped at 10 rows        
         AIFunctionFactory.Create(
             CountCustomersAsync,
             "count_customers",
